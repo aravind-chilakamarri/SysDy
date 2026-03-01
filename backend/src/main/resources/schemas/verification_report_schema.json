@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "VerificationReport",
+  "type": "object",
+  "required": ["score", "issues"],
+  "properties": {
+    "score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Overall score for this verification check"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "description": "Description of a specific issue found"
+      },
+      "description": "List of issues found during verification"
+    }
+  }
+}

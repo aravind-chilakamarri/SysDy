@@ -1,0 +1,114 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LearningPack",
+  "type": "object",
+  "required": ["explanation", "failure_story", "detection", "root_cause", "solution", "architecture"],
+  "properties": {
+    "explanation": {
+      "type": "object",
+      "required": ["text", "citations"],
+      "properties": {
+        "text": { "type": "string" },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "chunk_id": { "type": "integer" },
+              "sentence_range": {
+                "type": "array",
+                "items": { "type": "integer" },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          }
+        }
+      }
+    },
+    "failure_story": {
+      "type": "object",
+      "required": ["text", "citations"],
+      "properties": {
+        "text": { "type": "string" },
+        "citations": { "type": "array" }
+      }
+    },
+    "detection": {
+      "type": "object",
+      "required": ["text", "citations"],
+      "properties": {
+        "text": { "type": "string" },
+        "citations": { "type": "array" }
+      }
+    },
+    "root_cause": {
+      "type": "object",
+      "required": ["text", "citations"],
+      "properties": {
+        "text": { "type": "string" },
+        "citations": { "type": "array" }
+      }
+    },
+    "solution": {
+      "type": "object",
+      "required": ["text", "citations"],
+      "properties": {
+        "text": { "type": "string" },
+        "key_decisions": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "trade_offs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "citations": { "type": "array" }
+      }
+    },
+    "architecture": {
+      "type": "object",
+      "required": ["before", "after"],
+      "properties": {
+        "before": {
+          "type": "object",
+          "properties": {
+            "text": { "type": "string" },
+            "citations": { "type": "array" }
+          }
+        },
+        "after": {
+          "type": "object",
+          "properties": {
+            "text": { "type": "string" },
+            "citations": { "type": "array" }
+          }
+        }
+      }
+    },
+    "where_else_used": {
+      "type": "object",
+      "properties": {
+        "text": { "type": "string" },
+        "citations": { "type": "array" }
+      }
+    },
+    "practical_examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string" },
+          "citations": { "type": "array" }
+        }
+      }
+    },
+    "globalmart_example": {
+      "type": "object",
+      "properties": {
+        "text": { "type": "string" },
+        "is_generated": { "type": "boolean", "const": true }
+      }
+    }
+  }
+}

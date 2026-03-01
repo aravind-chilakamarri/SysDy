@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TermCard",
+  "type": "object",
+  "required": ["term", "definition_short"],
+  "properties": {
+    "term": {
+      "type": "string",
+      "description": "The glossary term"
+    },
+    "definition_short": {
+      "type": "string",
+      "description": "Brief one-line definition"
+    },
+    "definition_long": {
+      "type": "string",
+      "description": "Detailed definition with context"
+    },
+    "in_article_context": {
+      "type": "string",
+      "description": "How the term is used in the specific article"
+    },
+    "examples": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Practical examples"
+    },
+    "pitfalls": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Common mistakes or misconceptions"
+    },
+    "related_terms": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Related glossary terms"
+    },
+    "canonical_refs": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "URLs to canonical resources"
+    }
+  }
+}

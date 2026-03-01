@@ -1,0 +1,51 @@
+sources:
+  - name: "Netflix Tech Blog"
+    type: RSS
+    base_url: "https://netflixtechblog.com"
+    rss_url: "https://netflixtechblog.com/feed"
+    weight: 10
+  - name: "Uber Engineering"
+    type: RSS
+    base_url: "https://www.uber.com/blog/engineering"
+    rss_url: "https://www.uber.com/blog/engineering/rss/"
+    weight: 9
+  - name: "AWS Architecture Blog"
+    type: RSS
+    base_url: "https://aws.amazon.com/blogs/architecture"
+    rss_url: "https://aws.amazon.com/blogs/architecture/feed/"
+    weight: 9
+  - name: "Google Cloud Blog"
+    type: RSS
+    base_url: "https://cloud.google.com/blog"
+    rss_url: "https://cloud.google.com/blog/rss"
+    weight: 8
+  - name: "LinkedIn Engineering"
+    type: RSS
+    base_url: "https://engineering.linkedin.com"
+    rss_url: "https://engineering.linkedin.com/blog.rss.html"
+    weight: 8
+  - name: "Stripe Engineering"
+    type: RSS
+    base_url: "https://stripe.com/blog/engineering"
+    rss_url: "https://stripe.com/blog/feed.rss"
+    weight: 8
+  - name: "Cloudflare Blog"
+    type: RSS
+    base_url: "https://blog.cloudflare.com"
+    rss_url: "https://blog.cloudflare.com/rss"
+    weight: 7
+  - name: "Meta Engineering"
+    type: RSS
+    base_url: "https://engineering.fb.com"
+    rss_url: "https://engineering.fb.com/feed/"
+    weight: 9
+  - name: "Spotify Engineering"
+    type: RSS
+    base_url: "https://engineering.atspotify.com"
+    rss_url: "https://engineering.atspotify.com/feed/"
+    weight: 7
+  - name: "GitHub Engineering"
+    type: RSS
+    base_url: "https://github.blog/engineering"
+    rss_url: "https://github.blog/feed/"
+    weight: 7

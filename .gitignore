@@ -1,0 +1,36 @@
+# Env and secrets (do not commit)
+.env
+.env.local
+.env.*.local
+infra/.env
+
+# Backend (Java / Maven)
+backend/target/
+backend/*.log
+backend/.env
+backend/.env.local
+
+# Frontend (Node / Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env*.local
+frontend/npm-debug.log*
+frontend/.pwa/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+.cache/

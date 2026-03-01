@@ -1,0 +1,32 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+  flyway:
+    enabled: false
+
+jwt:
+  secret: test-secret-key-for-testing-min-32-chars!!
+  expiration-ms: 86400000
+
+openai:
+  api-key: test-key
+  model: gpt-4o
+  embedding-model: text-embedding-3-small
+  base-url: http://localhost:8089
+
+llm:
+  provider: openai
+
+app:
+  daily-selection-cron: "0 0 6 * * *"
+  max-verification-iterations: 3
+  chunk-size: 700
+  chunk-overlap: 100
+  embedding-dimensions: 1536

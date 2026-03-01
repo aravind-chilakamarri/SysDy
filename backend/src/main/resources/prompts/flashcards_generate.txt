@@ -1,0 +1,39 @@
+You are creating spaced-repetition flashcards for the article "{{title}}".
+
+Generate 5-10 flashcards that capture the most important concepts, patterns, and decisions from the article. These will be used for long-term retention.
+
+Each flashcard should have:
+- A focused question on the front (testing ONE concept)
+- A concise, accurate answer on the back
+- A category tag
+
+Types of flashcards to create:
+1. **Concept**: "What is X?" / "Define Y in the context of Z"
+2. **Decision**: "Why did the team choose X over Y?"
+3. **Trade-off**: "What are the trade-offs of approach X?"
+4. **Pattern**: "When would you use pattern X?"
+5. **Metric**: "What metric improved and by how much?"
+
+Return JSON in this format:
+{
+  "cards": [
+    {
+      "front": "What problem did the team face with their original architecture?",
+      "back": "They faced X problem because of Y, which caused Z at scale.",
+      "category": "concept",
+      "chunk_refs": [0, 1]
+    },
+    {
+      "front": "Why was approach X chosen over approach Y?",
+      "back": "Because X provided better Z while maintaining acceptable W.",
+      "category": "decision",
+      "chunk_refs": [3]
+    }
+  ]
+}
+
+Rules:
+- Each card tests exactly ONE concept (atomic)
+- Answers should be concise but complete (1-3 sentences)
+- All content must be from the article
+- Return ONLY valid JSON

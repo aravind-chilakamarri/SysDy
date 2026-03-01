@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Flashcards",
+  "type": "object",
+  "required": ["cards"],
+  "properties": {
+    "cards": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["front", "back", "category"],
+        "properties": {
+          "front": {
+            "type": "string",
+            "description": "Question on the front of the card"
+          },
+          "back": {
+            "type": "string",
+            "description": "Answer on the back of the card"
+          },
+          "category": {
+            "type": "string",
+            "enum": ["concept", "decision", "trade_off", "pattern", "metric"],
+            "description": "Category of the flashcard"
+          },
+          "chunk_refs": {
+            "type": "array",
+            "items": { "type": "integer" },
+            "description": "References to source chunk indices"
+          }
+        }
+      }
+    }
+  }
+}

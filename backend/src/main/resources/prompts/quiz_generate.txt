@@ -1,0 +1,49 @@
+You are creating a quiz to test understanding of the article "{{title}}" from {{source}}.
+
+Generate 5-10 questions of varying types and difficulty. The quiz should test deep understanding, not just surface-level recall.
+
+Question types to include (mix of all three):
+
+1. **MCQ (Multiple Choice)**: 4 options, exactly 1 correct. Test conceptual understanding.
+2. **Short Answer**: Require a brief (1-3 sentence) explanation. Test ability to articulate concepts.
+3. **Design Mini-Prompt**: Present a scenario and ask how the concepts from the article would apply. Test practical application.
+
+Return JSON in this format:
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "What was the primary motivation for...",
+      "options": ["A) ...", "B) ...", "C) ...", "D) ..."],
+      "correct_answer": "B",
+      "explanation": "The article explains that...",
+      "difficulty": "medium",
+      "chunk_refs": [0, 2]
+    },
+    {
+      "id": "q2",
+      "type": "short_answer",
+      "question": "Explain why the team chose...",
+      "correct_answer": "The team chose X because...",
+      "explanation": "According to the article...",
+      "difficulty": "hard",
+      "chunk_refs": [3, 4]
+    },
+    {
+      "id": "q3",
+      "type": "design_prompt",
+      "question": "You're designing a system that needs to handle... How would you apply the concepts from this article?",
+      "correct_answer": "A good approach would be to...",
+      "explanation": "This applies the same principles as...",
+      "difficulty": "hard",
+      "chunk_refs": [1, 5]
+    }
+  ]
+}
+
+Rules:
+- All questions must be answerable from the article content
+- Include chunk references for traceability
+- Difficulty: easy (1-2), medium (3-5), hard (2-3)
+- Return ONLY valid JSON
